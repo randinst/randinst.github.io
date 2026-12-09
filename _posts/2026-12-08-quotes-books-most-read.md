@@ -78,7 +78,7 @@ tags:
 
 ---
 
-*Are you tired? Helpless? Stuck in a debt spiral? It's your health, man! It's you not taking these sweet green supplements that's holding you back. Everything will be made clear to you in the next chapter.*
+*Are you tired? Helpless? Stuck in a debt spiral? It's your health, man! It is you not taking these sweet green supplements that's holding you back. Everything will be made clear to you in the next chapter.*
 
 ---
 
