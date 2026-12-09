@@ -181,3 +181,11 @@ tags:
 *Honey, did you know the Incas had an empire?*
 
 ---
+
+*Had someone made a sitcom called Vladimir Darn Tootin', maybe he wouldn't be so angry at all of us all the time.*
+
+---
+
+*I stepped on a club sandwich with my club foot.*
+
+---
