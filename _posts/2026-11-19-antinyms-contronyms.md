@@ -182,6 +182,10 @@ tags:
 
 ---
 
+*Don't play tennis if you don't want to get wimbled on.*
+
+---
+
 *Had someone made a sitcom called Vladimir Darn Tootin', maybe he wouldn't be so angry at all of us all the time.*
 
 ---
